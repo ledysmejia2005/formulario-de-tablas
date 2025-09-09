@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de pagos</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        td {
+            padding: 6px;
+        }
+        fieldset {
+            border: 1px solid #333;
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        input, textarea {
+            padding: 4px;
+        }
+        button {
+            padding: 8px 15px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h3>2. Formularios de pagos</h3>
+    <form>
+        <fieldset>
+            <legend>MIS DATOS</legend>
+            <table>
+                <tr>
+                    <td>1. Nombre</td>
+                    <td><input type="text" placeholder="Escriba aqui su nombre" name="nombre"></td>
+                </tr>
+                <tr>
+                    <td>2. Correo electronico:</td>
+                    <td><input type="email" placeholder="ejemplo@dominio.com" name="correo"></td>
+                </tr>
+                <tr>
+                    <td>3. Telefono</td>
+                    <td><input type="tel" placeholder="ej. +34649875651265" name="telefono"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Dirección</legend>
+            <table>
+                <tr>
+                    <td colspan="2">
+                        <textarea rows="3" cols="40" placeholder="Dirección completa"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>1. Dirección:</td>
+                    <td><input type="text" name="dirección"></td>
+                </tr>
+                <tr>
+                    <td>2. Codigo postal:</td>
+                    <td><input type="text" placeholder="CP" name="codigo postal"></td>
+                </tr>
+                <tr>
+                    <td>3. Ciudad:</td>
+                    <td><input type="text" placeholder="Ciudad" name="ciudad"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>Forma de pago</legend>
+            <table>
+                <tr>
+                    <td>1. Tarjetas de Crédito</td>
+                    <td>
+                        <input type="radio" name="tarjeta" value="visa">VISA <br>
+                        <input type="radio" name="tarjeta" value="amex">American Express <br>
+                        <input type="radio" name="tarjeta" value="mastercard">Master Card
+                    </td>
+                </tr>
+                <tr>
+                    <td>2. Numero tarjeta</td>
+                    <td><input type="text" placeholder="Numero tarjeta" name="num_tarjeta"></td>
+                </tr>
+                <tr>
+                    <td>3. Código seguridad</td>
+                    <td><input type="password" placeholder="Código_seguridad" name="codigo_seguridad"></td>
+                </tr>
+                <tr>
+                    <td>4. Nombre tarjeta</td>
+                    <td><input type="text" placeholder="Nombre_tarjeta"></td>
+                </tr>
+            </table>
+        </fieldset>
+        <button type="submit">Comprar</button>
+    </form>    
+</body>
+</html>

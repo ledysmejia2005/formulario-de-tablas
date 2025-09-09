@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Machote de Inventario de Personal</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    td, th {
+      border: 1px solid black;
+      padding: 6px;
+      text-align: left;
+    }
+    th {
+      background-color: #004d26;
+      color: white;
+      font-size: 20px;
+      text-align: center;
+    }
+    .subtitulo {
+      background-color: #d9ead3;
+      font-weight: bold;
+    }
+    .subtitulo-amarillo {
+      background-color: #fff2cc;
+      font-weight: bold;
+    }
+    input {
+      width: 95%;
+      border: none;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <table>
+      <!-- Encabezado -->
+      <tr>
+        <th colspan="6">Machote de Inventario de Personal</th>
+      </tr>
+      <tr>
+        <td colspan="6" style="text-align:right;">Inventario de Personal</td>
+      </tr>
+
+      <!-- Datos básicos -->
+      <tr>
+        <td>NOMBRE</td>
+        <td colspan="3"><input type="text" name="nombre"></td>
+        <td>ESTADO CIVIL</td>
+        <td><input type="text" name="estado_civil"></td>
+      </tr>
+      <tr>
+        <td>DIRECCIÓN</td>
+        <td colspan="5"><input type="text" name="direccion"></td>
+      </tr>
+      <tr>
+        <td>TELÉFONO</td>
+        <td colspan="2"><input type="text" name="telefono"></td>
+        <td>COMPAÑÍA DE SEGUROS</td>
+        <td colspan="2"><input type="text" name="seguro"></td>
+      </tr>
+
+      <!-- Estado de salud -->
+      <tr>
+        <td colspan="6" class="subtitulo-amarillo">ESTADO GENERAL DE SALUD (Marca con una X la opción)</td>
+      </tr>
+      <tr>
+        <td><label><input type="checkbox" name="hepatitis"> Hepatitis</label></td>
+        <td><label><input type="checkbox" name="gastritis"> Gastritis</label></td>
+        <td><label><input type="checkbox" name="asma"> Asma</label></td>
+        <td><label><input type="checkbox" name="anemias"> Anemias</label></td>
+        <td><label><input type="checkbox" name="diabetes"> Diabetes</label></td>
+        <td><label><input type="checkbox" name="alergias"> Alergias</label></td>
+      </tr>
+      <tr>
+        <td><label><input type="checkbox" name="hipertension"> Hip. Arterial</label></td>
+        <td><label><input type="checkbox" name="hipotension"> Hipo. Arterial</label></td>
+        <td>OTRO: <input type="text" name="otro_salud"></td>
+        <td><label><input type="checkbox" name="celiaco"> Celiaco</label></td>
+        <td><label><input type="checkbox" name="epilepsia"> Epilepsia</label></td>
+        <td></td>
+      </tr>
+
+      <!-- Experiencia laboral -->
+      <tr>
+        <td colspan="6" class="subtitulo-amarillo">EXPERIENCIA LABORAL</td>
+      </tr>
+      <tr>
+        <td>EMPRESA</td>
+        <td colspan="5"><input type="text" name="empresa"></td>
+      </tr>
+      <tr>
+        <td>NOMBRE DEL PUESTO</td>
+        <td colspan="5"><input type="text" name="puesto"></td>
+      </tr>
+      <tr>
+        <td>FUNCIONES DEL PUESTO</td>
+        <td colspan="5"><input type="text" name="funciones"></td>
+      </tr>
+
+      <!-- Formación académica -->
+      <tr>
+        <td colspan="6" class="subtitulo">FORMACIÓN ACADÉMICA</td>
+      </tr>
+      <tr>
+        <td>ESCOLARIDAD</td>
+        <td colspan="5"><input type="text" name="escolaridad"></td>
+      </tr>
+      <tr>
+        <td>ESCUELA</td>
+        <td colspan="5"><input type="text" name="escuela"></td>
+      </tr>
+      <tr>
+        <td>PROFESIÓN</td>
+        <td colspan="5"><input type="text" name="profesion"></td>
+      </tr>
+
+      <!-- Estudios adicionales -->
+      <tr>
+        <td colspan="6" class="subtitulo">ESTUDIOS ADICIONALES</td>
+      </tr>
+      <tr>
+        <td>ENTIDAD O ESCUELA</td>
+        <td colspan="5"><input type="text" name="entidad"></td>
+      </tr>
+      <tr>
+        <td>TÍTULO</td>
+        <td colspan="5"><input type="text" name="titulo"></td>
+      </tr>
+
+      <!-- Información adicional -->
+      <tr>
+        <td colspan="6" class="subtitulo">INFORMACIÓN ADICIONAL</td>
+      </tr>
+      <tr>
+        <td>PUESTO</td>
+        <td colspan="5"><input type="text" name="puesto_actual"></td>
+      </tr>
+      <tr>
+        <td>No. EMPLEADO</td>
+        <td colspan="5"><input type="text" name="num_empleado"></td>
+      </tr>
+      <tr>
+        <td>No. AÑOS EN EL PUESTO</td>
+        <td colspan="5"><input type="number" name="anos_puesto"></td>
+      </tr>
+      <tr>
+        <td>PUESTOS ANTERIORES</td>
+        <td colspan="5"><input type="text" name="puestos_anteriores"></td>
+      </tr>
+      <tr>
+        <td>COMENTARIOS</td>
+        <td colspan="5"><input type="text" name="comentarios"></td>
+      </tr>
+    </table>
+    <br>
+    <button type="submit">Guardar</button>
+  </form>
+</body>
+</html>
+
+  
+    
+     
